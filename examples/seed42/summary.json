@@ -1,0 +1,33 @@
+{
+  "seed": 42,
+  "candidates": 150,
+  "simulations": 1000,
+  "cost_source": "synthetic distance-based travel costs; USD including time at $40/hour",
+  "optimized_route": [
+    "Austin origin",
+    "DEMO-036",
+    "DEMO-134",
+    "DEMO-148",
+    "DEMO-075",
+    "DEMO-114",
+    "DEMO-094",
+    "Austin origin"
+  ],
+  "baseline_same_sites_score_order": [
+    "DEMO-134",
+    "DEMO-148",
+    "DEMO-036",
+    "DEMO-075",
+    "DEMO-114",
+    "DEMO-094"
+  ],
+  "expected_optimized_cost_usd": 2813.045201117887,
+  "expected_baseline_cost_usd": 3419.12740370198,
+  "mean_scenario_savings_fraction": 0.17439972407358312,
+  "savings_90pct_scenario_interval": [
+    0.06303063349297422,
+    0.2732937342603711
+  ],
+  "rank_interval_type": "Dirichlet weight sensitivity; not a confidence interval",
+  "site_data_source": "synthetic demonstration"
+}
