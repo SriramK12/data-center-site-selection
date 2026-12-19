@@ -117,7 +117,7 @@ def analyze(frame, seed=42, simulations=1000, visits=6):
     savings = 1 - np.asarray(optimized) / np.asarray(original)
     ids = top.site_id.to_numpy()
     report = {"seed": seed, "candidates": len(frame), "simulations": simulations,
-              "cost_source": "synthetic distance-based travel costs; USD including time at $40/hour",
+              "cost_source": "demo distance-based travel costs; USD including time at $40/hour",
               "optimized_route": ["Austin origin", *ids[np.array(route) - 1].tolist(), "Austin origin"],
               "baseline_same_sites_score_order": ids[np.array(selected) - 1].tolist(),
               "expected_optimized_cost_usd": float(np.mean(optimized)),

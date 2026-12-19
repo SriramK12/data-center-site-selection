@@ -2,7 +2,7 @@
   "seed": 42,
   "candidates": 150,
   "simulations": 1000,
-  "cost_source": "synthetic distance-based travel costs; USD including time at $40/hour",
+  "cost_source": "demo distance-based travel costs; USD including time at $40/hour",
   "optimized_route": [
     "Austin origin",
     "DEMO-036",
@@ -29,5 +29,5 @@
     0.2732937342603711
   ],
   "rank_interval_type": "Dirichlet weight sensitivity; not a confidence interval",
-  "site_data_source": "synthetic demonstration"
+  "site_data_source": "demo data"
 }

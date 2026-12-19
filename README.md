@@ -2,7 +2,7 @@
 
 Score candidate locations, measure ranking sensitivity to preferences, and find a low-cost six-site visit tour from the top ten. Travel costs are evaluated under independent Monte Carlo scenarios after optimization.
 
-![Synthetic candidate ranking and route](examples/seed42/overview.svg)
+![Demo candidate ranking and route](examples/seed42/overview.svg)
 
 ## Run it
 
@@ -24,13 +24,13 @@ The `site-select` command is also installed. For the checked-in numerical enviro
 4. Among the top ten, enumerate six-site subsets whose mean score is within 0.03 of the top-six mean, then enumerate every visit ordering. Choose the minimum expected round-trip generalized cost from Austin. The search is exact for this small supplied cost matrix.
 5. Evaluate the chosen route under a fresh, independent scenario sample. Compare against visiting **the same six sites** in ranking order, so the routing comparison isolates ordering.
 
-Distance uses a spherical haversine calculation. Trips below 350 km are modeled as drives; longer trips as flights. The cost function includes transport and time valued at $40/hour. Synthetic lognormal fare/cost multipliers and exponential flight delays generate scenario variation. There is no live flight pricing, road routing API, or airline timetable.
+Distance uses a spherical haversine calculation. Trips below 350 km are modeled as drives; longer trips as flights. The cost function includes transport and time valued at $40/hour. Demo lognormal fare/cost multipliers and exponential flight delays generate scenario variation. There is no live flight pricing, road routing API, or airline timetable.
 
 ## Seed 42 demonstration
 
 | Result | Value |
 | --- | ---: |
-| Synthetic candidates | 150 |
+| Demo candidates | 150 |
 | Ranking weight draws | 1,000 |
 | Evaluation travel scenarios | 1,000 |
 | Expected optimized generalized trip cost | $2,813.05 |
@@ -60,6 +60,6 @@ The CLI writes input candidates, full rankings, travel scenarios, and a JSON rep
 
 ## Scope
 
-The bundled `DEMO-xxx` locations are fictional coordinates and criteria, **not real county assessments**. The code supports externally prepared public-data CSVs, but no public dataset is bundled or claimed as validated. This prototype does not evaluate a 50 MW project's actual grid connection, water, zoning, taxes, land availability, or fiber capacity. Route savings are conditional on the synthetic cost model. It does not reproduce historical resume claims.
+The bundled `DEMO-xxx` locations are fictional coordinates and criteria, **not real county assessments**. The code supports externally prepared public-data CSVs, but no public dataset is bundled or claimed as validated. This prototype does not evaluate a 50 MW project's actual grid connection, water, zoning, taxes, land availability, or fiber capacity. Route savings are conditional on the demo cost model. It does not reproduce historical resume claims.
 
 Tests check criterion dominance, constant columns, weight scaling, known geographic distance, exact route optimality against a separate brute-force check, site-quality constraints, and reproducibility.

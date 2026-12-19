@@ -30,9 +30,9 @@ for n, (lat, lon) in enumerate(coords[:-1]):
 axes[1].set_xlabel("Longitude (degrees)")
 axes[1].set_ylabel("Latitude (degrees)")
 axes[1].set_title("Optimized tour · schematic geographic coordinates")
-TITLE = "Site ranking & visit routing · synthetic candidates"
+TITLE = "Site ranking & visit routing · demo candidates"
 
 fig.suptitle(TITLE, fontsize=15, fontweight="bold")
-fig.text(.5, .01, "Synthetic demonstration · seed 42 by default · conditional on model assumptions", ha="center", fontsize=9, color="#555")
+fig.text(.5, .01, "Demo data · seed 42 by default · conditional on model assumptions", ha="center", fontsize=9, color="#555")
 fig.tight_layout(rect=[0, .05, 1, .93])
 fig.savefig(root / "overview.svg", bbox_inches="tight", metadata={"Date": None})
